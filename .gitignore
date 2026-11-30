@@ -1,0 +1,20 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local database
+data/gym.db
+
+# Virtual environment & Python cache
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.py[cod]
+*$py.class
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
